@@ -25,6 +25,10 @@
 
 [Nest](https://github.com/nestjs/nest) framework TypeScript starter repository.
 
+## 📦 Postman Collection
+
+👉 **[View Full API Docs](https://documenter.getpostman.com/view/27749166/2sB3WwpH8B)**  
+
 ## Project setup
 
 ```bash
